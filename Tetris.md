@@ -63,4 +63,26 @@ Score have a findOne method :
 
 	findOne(options, callback)
 	
-It finds the document in database wich match options argument		
+It finds the document in database wich match options argument.
+
+FindOne is a I/O function. it have to read all the documents in database to find the one which match the options. So we tell findOne to _saveScoreInDataBase_ after it has find the matching.
+
+_saveScoreInDataBase_ is get called with err and storedScore arguements
+(storedScore is the found document).
+
+	 function saveScoreInDataBase(err, storedScore) {
+		 if(storedScore){
+				if(score > storedScore.score )
+                storedScore.score = score;
+	          storedScore.save();
+	          return res.sendStatus(200)
+	    }else{
+	          var newScore = new Score({username:savedUsername,score:score});
+	          newScore.save();
+	          return res.sendStatus(200)
+	    }
+    }
+    
+If username already exist in database so we update the user score and save it and then we use [sendStatus](https://expressjs.com/en/4x/api.html#res.sendStatus) to tell client we have successfully accepted the request.(for successfull reqeust [http status code 200](http://www.restapitutorial.com/httpstatuscodes.html) is used)
+
+Here routing is completed. next we have to write code for our model.
