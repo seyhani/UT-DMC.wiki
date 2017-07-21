@@ -1,1 +1,1 @@
-Welcome to the DevilMayCry wiki!
+Tutorial on how to add tetris game
