@@ -36,7 +36,7 @@ Then we have find high score of the user with this username (if exists in databa
 So we define a function for this:
 
     function renderTetrisGamePageWithUserScore(err, storedUserScore) {
-        res.render("game", {score:savedUsername});
+        res.render("game", {score: storedUserScore});
     }
 
 ### Post route
