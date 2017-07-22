@@ -71,7 +71,7 @@ Then we define a function to be able to *post* username and high score.
 	}	
 
 The funciton post the provided data to the url.	
-[Promise]	() will be explained later. for now it's just a type for variables for return value of a [asynchronous]() function.
+[Promise](https://github.com/amirs7/DevilMayCry/wiki/Promise) will be explained later. for now it's just a type for variables that are return value of a **asynchronous** function.
 
 Then we add the following code to prevent game to be started immediately after page loaded but to start the game after button click.
 
