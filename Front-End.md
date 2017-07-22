@@ -46,7 +46,8 @@ functions to retrieve and store high score in cookies
 	        highscore = 0;
 	    return highscore;
 	} 
-=====
+****
+
 	function setHighScore() {
 	    var highscore = getHighScore();
 	    if(score > highscore)
